@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAF AI — Image Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">RAF<span>AI</span>.</div>
+    <div class="version">CREATIVE STUDIO / 001</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR PERSONAL IMAGE GENERATOR</p>
+      <h1>Imagine.<br><span>Create.</span></h1>
+      <p class="subtitle">
+        Turn your imagination into visual reality.
+      </p>
+    </section>
+
+    <section class="generator">
+      <label for="prompt">DESCRIBE YOUR IMAGE</label>
+      <textarea id="prompt" placeholder="A dreamy garden in the middle of summer..."></textarea>
+
+      <div class="controls">
+        <select id="ratio">
+          <option value="1:1">Square · 1:1</option>
+          <option value="16:9">Landscape · 16:9</option>
+          <option value="9:16">Portrait · 9:16</option>
+        </select>
+        <button id="generate">Generate ↗</button>
+      </div>
+      <p id="status">IMAGE ENGINE · NOT CONNECTED YET</p>
+    </section>
+
+    <footer>RAF AI © 2026 — MADE FOR IMAGINATION</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
